@@ -1,0 +1,196 @@
+
+
+
+html, body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    
+}
+
+body.fade-out {
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.cherry-bomb-one-regular {
+  font-family: "Cherry Bomb One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  margin: 0;
+}
+
+body {
+    background-color: aquamarine;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.wrapper {
+  display: flex;
+  width: 100vh;
+  padding-right: 40px;  
+  background-color: aquamarine;
+}
+.main {
+    display: flex;
+    flex-flow: column;
+    width: 85%;
+}
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  background-color: rgba(255, 255, 255, 0.1); /* Fundo leve e translúcido */
+  padding: 15px;
+  backdrop-filter: blur(10px); /* efeito de vidro fosco */
+  border-radius: 12px;
+}
+
+.menu .navegacao {
+    text-align: center;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  background-color: rgba(255, 255, 255, 0.2); /* botão transparente */
+  padding: 10px 20px;
+  border: 2px solid #66bb6a; /* contorno verde */
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  margin-bottom: 10px;
+  list-style: none;
+  font-size: 1.5rem;
+}
+
+
+.nav, a{
+    padding: 0;
+    text-decoration: none;
+}
+
+
+.menu .navegacao:hover {
+  background-color: rgba(102, 187, 106, 0.3); /* muda o tom no hover */
+  color: #2e7d32;
+  transform: scale(1.05);
+}
+
+.header {
+    background-color: rgb(5, 108, 108);
+    height: 300px;
+    overflow: hidden;
+}
+
+.header .banner {
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    min-width: 500px;
+    
+
+}
+span {
+    display: flex;
+    font-family: "Cherry Bomb One", system-ui;
+    font-size: 60px;
+    color: rgba(10, 10, 10, 0.6);    
+    margin: 0;
+    position: absolute;
+    min-width: 400px;
+}
+.content {
+    background-color: white;
+    min-height: 300px;
+    padding: 20px;
+}
+.footer {
+    background-color: #44bde2;
+    color: rgb(0, 0, 0);
+    min-height: 200px;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.footer-section {display: inline-flex;
+    text-align: center;
+    gap: 15px;
+}
+
+.sobre {
+    height: 400px;
+}
+
+
+
+/*COnfiguração do botao inicio*/
+
+.botao-inicio { 
+    position: fixed;
+    width: 50px;
+    margin-top: 400px;
+    margin-left: 355px;
+
+}
+
+
+table {
+    align-items: center;
+    text-align: left;
+    width: 100%;
+    height: 3rem;
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+thead th {
+    border: 1px solid rgb(136, 134, 134);
+    padding: 5px;
+    background-color: black;
+    color: rgb(211, 209, 209);
+}
+
+tbody td {
+    
+    border: 1px solid rgb(136, 134, 134);
+    padding: 5px;
+}
+
+tr:hover {
+    background-color: #86f08b;
+    font-weight: bold;
+}
+
+
+.agendar { 
+    display: block;
+    justify-content: center;
+    margin-top: 20px;
+    width: 100px;
+
+}
+
+
+.grupo {
+  display: flex;          
+  gap: 10px;              
+  align-items: center;    
+  margin-bottom: 15px;    
+}
+
+input {
+    padding: 5px;
+    flex: 1
+}
+
+.campo {
+    display: flex;
+    gap: 10px;
+    margin-right: 25px;
+     flex: 1;
+}
+
+.campo input {
+     flex: 1;
+}
